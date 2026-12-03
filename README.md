@@ -24,6 +24,7 @@ I spent ~8 years in investment banking structuring and approving credit deals. T
 ## 🚀 What I'm doing now
 
 - 🎓 **Master in Financial Technology, IE University (2026 – 2027)**: Python, relational and NoSQL databases, cloud computing, AI & ML, mathematics and algorithms, technology leadership. Scholarship for professional track record.
+- 💡 **V-home**: preparing my own startup for IE's Venture Lab 2027 incubator.
 - 🛠️ **Building my own projects** (below), applying engineering discipline: tests, CI, pinned dependencies, documented decisions.
 
 ## ⭐ Featured projects
@@ -49,8 +50,8 @@ A deck recommender for my competitive Disney Lorcana team, combining tournament 
 My goal is to **lead AI and digital transformation initiatives in financial services**, at a big tech with a financial-services business, a bank's innovation unit or a fintech, solving real financial problems with AI: credit risk, fraud and pricing.
 
 **Next on my roadmap (2026 – 2027):**
-- [ ] ML portfolio on GitHub: **credit-risk model**, **financial RAG chatbot** and **time-series forecasting**
-- [ ] Google Cloud certification
+- [ ] Keep developing my own **systematic trading platform**
+- [ ] Build **V-home**, my startup, in IE's **Venture Lab 2027** incubator
 - [ ] Finish the MFT at IE University (July 2027)
 
 ## 🧰 Toolbox
