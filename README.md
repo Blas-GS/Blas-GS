@@ -28,13 +28,9 @@ I spent ~8 years in investment banking structuring and approving credit deals. T
 
 ## ⭐ Featured projects
 
-### 📈 Systematic Trading Platform · *private repo, in progress*
-An automated, long-only systematic trading platform built with the mindset of a risk committee.
-- **Deterministic core:** orders come from tested code, never from an LLM. A **risk guardian** with hard limits validates every order; anything that increases risk requires human approval.
-- **Research before code:** strategy, platform and validation research plus a red-team review, captured in **10+ Architecture Decision Records**.
-- **Rigorous validation:** out-of-sample holdout, Deflated Sharpe Ratio and Probability of Backtest Overfitting, followed by months of paper trading before any real capital.
-- **Reproducible data pipeline:** crypto history (800+ symbols) and UCITS ETF series ingested with quality checks, bit-for-bit reproducible rebuilds and cross-checks against issuers' NAVs.
-- **Stack:** Python 3.14, uv, pytest, ruff, mypy, gitleaks, GitHub Actions CI.
+### 📈 Systematic Trading Platform · *private, in progress*
+An automated, long-only systematic trading platform designed with the mindset of a risk committee: a deterministic, fully tested core, hard risk limits on every order, and human approval for anything that increases risk. Strategies must pass rigorous out-of-sample validation and paper trading before any real capital is involved.
+- **Stack:** Python, pytest, GitHub Actions CI.
 
 ### 🎮 [Life Skill Manager – AION 2](https://github.com/Blas-GS/life-skill-manager-aion2) · *open source (MIT)*
 A local app that tells you which crafting recipes are profitable right now in the in-game market: buy ingredients, craft, sell. Basically a P&L engine for a virtual economy.
@@ -43,10 +39,10 @@ A local app that tells you which crafting recipes are profitable right now in th
 - **Stack:** Python, FastAPI, vanilla JS dashboard, SQLite / Supabase (Postgres), OpenCV, pytest, Dependabot.
 
 ### 🧠 Second Brain · *private*
-A personal knowledge system: an Obsidian vault versioned with Git that gives an AI assistant up-to-date context about my work and studies. It updates itself weekly from my documents, stores only summaries, and runs secret scanning and a personal-data detector before every commit.
+A personal knowledge system built on Obsidian and Git that keeps an AI assistant up to date with my work and studies, with automated weekly updates and privacy safeguards.
 
 ### 🃏 Meta Lorcana · *in planning*
-A deck recommender for my competitive Disney Lorcana team, combining local tournament meta with deck-vs-deck matchup statistics.
+A deck recommender for my competitive Disney Lorcana team, combining tournament meta with matchup statistics.
 
 ## 🎯 Where I'm heading
 
@@ -60,10 +56,13 @@ My goal is to **lead AI and digital transformation initiatives in financial serv
 ## 🧰 Toolbox
 
 **Finance:** structured finance · credit analysis · debt capital markets · M&A · Bloomberg
+
 **Tech:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
 **Learning:** cloud (GCP) · machine learning · data engineering
 
 ## 📫 Let's connect
 
-<!-- TODO: add LinkedIn URL (and email if you want it public) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blasgonzalezsanchez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/blasgonzalezsanchez/) [![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:blas.gonzalezsanchez@gmail.com) ✉️ blas.gonzalezsanchez@gmail.com
+
 Open to conversations about **AI in finance, fintech and digital transformation**, from Madrid or remote.
