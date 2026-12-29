@@ -40,19 +40,19 @@ A local app that tells you which crafting recipes are profitable right now in th
 - **Ban-safe market reading:** reads only the screen (recording or screenshot) with Windows OCR; never touches the game, its memory or its network.
 - **Stack:** Python, FastAPI, vanilla JS dashboard, SQLite / Supabase (Postgres), OpenCV, pytest, Dependabot.
 
-### 💶 [Budget Manager](https://github.com/Blas-GS/budget-manager) · *public, MFT coursework*
+### 💶 [Budget Manager](https://github.com/Blas-GS/budget-manager) · *public, MFT group project*
 A command-line tool that records income and expenses and analyses them with pandas: data-quality checks, monthly summaries and spending rankings, always kept separate by currency.
 - **Stack:** Python, pandas, automated tests.
 
-### 📒 [Ledger](https://github.com/Blas-GS/smd-app) · *public, MFT coursework*
+### 📒 [Ledger](https://github.com/Blas-GS/smd-app) · *public, MFT group project*
 A personal finance ledger that grew from a command-line script into a containerised web application, with an API, a database and a web page.
 - **Stack:** Python, FastAPI, PostgreSQL, nginx, Docker Compose, pytest, GitHub Actions CI.
 
 ### 🧠 Second Brain · *private*
 A personal knowledge system built on Obsidian and Git that keeps an AI assistant up to date with my work and studies, with automated weekly updates and privacy safeguards.
 
-### 🃏 Meta Lorcana · *in progress*
-A deck recommender for my competitive Disney Lorcana team, combining tournament meta with matchup statistics. A first web dashboard is already working.
+### 🃏 Meta Lorcana · *completed, in maintenance*
+A deck recommender for my competitive Disney Lorcana team, combining tournament meta with matchup statistics. Delivered as a web dashboard, now in maintenance with regular data updates.
 
 ### 🎸 AI Guitar Teacher · *private, in planning*
 A voice-based guitar teacher for mobile that listens, watches and gives feedback. Feasibility tests are planned for early 2027.
