@@ -44,7 +44,7 @@ A local app that tells you which crafting recipes are profitable right now in th
 A command-line tool that records income and expenses and analyses them with pandas: data-quality checks, monthly summaries and spending rankings, always kept separate by currency.
 - **Stack:** Python, pandas, automated tests.
 
-### 📒 [Ledger](https://github.com/Blas-GS/smd-app) · *public, MFT group project*
+### 📒 [Ledger](https://github.com/Blas-GS/smd-app) · *public, MFT individual project*
 A personal finance ledger that grew from a command-line script into a containerised web application, with an API, a database and a web page.
 - **Stack:** Python, FastAPI, PostgreSQL, nginx, Docker Compose, pytest, GitHub Actions CI.
 
